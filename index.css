@@ -120,7 +120,7 @@ header #call:hover{
     max-width: 80%;
   }
 }
- .swiper {
+.swiper {
       width: 100%;
       height: 100vh;
       overflow: hidden;
@@ -172,21 +172,27 @@ header #call:hover{
     }
     
 /*  about section */
-
+#about-section{
+  margin-bottom: 5rem;
+}
 #about-section figure{
   width: 30%;
+}
+#about-section h3{
+  padding-top: 2rem;
 }
 #about-section h1, h2{
     color: #B18A47;
     font-size: 2rem;
     font-weight: 600;
-}
-#about-section p{
+  }
+  #about-section p{
     font-size: 1.2rem;
     line-height: 1.2;
-}
-.info-about-us h3{
+  }
+  .info-about-us h3{
     color:#B18A47;
+    padding-top: 2rem;
     font-size: 2rem;
     font-weight: 600;
 }
@@ -197,7 +203,9 @@ header #call:hover{
 }
 
 /* service section*/
-
+#services-section{
+  margin-bottom: 5rem;
+}
 .service-card{
     background-color:#0B1E41;
     color: #B18A47;
@@ -205,6 +213,7 @@ header #call:hover{
 #services-section h1 {
   letter-spacing: 1px;
   color: #B18A47;
+    padding-top: 2rem;
 }
 .service-card {
   transition: all 0.3s ease;
@@ -223,7 +232,11 @@ header #call:hover{
 }
 
 /* Pricing section    */
-
+#pricing-section{
+  margin-bottom: 5rem;
+  padding: 5rem 0;
+  background: #EEEEEE;
+}
 #pricing-section figure {
   width: 100%;
   margin: 0 auto;
@@ -235,7 +248,10 @@ header #call:hover{
 }
 
 /*  faq section*/
-
+   #testamonia-section{
+       margin-top: 5rem;
+      margin-bottom: 5rem;
+   }
     .accordion-item {
       border: 1px solid #eee;
       border-radius: 10px;
@@ -293,7 +309,9 @@ header #call:hover{
 
     /* how save section*/
     #how-save{
-      background: #f4f4e2;
+      background: #F9F9F9;
+      margin-top: 5rem;
+      margin-bottom: 5rem;
     }
     #how-save h1,.icon{
       color: #B18A47;
@@ -304,7 +322,9 @@ header #call:hover{
    }
 
    /*testamonia section*/
-
+#testamonia-section .swiper {
+  height: auto !important;
+}
 #testamonia-section {
   width: 100% ;
   height: 70vh !important;
@@ -323,7 +343,9 @@ header #call:hover{
  }
 
    /*contact section*/
-
+#contact-section .container{
+  padding-top: 4.5rem;
+}
   form{
     background-color: #c8c8c643;
     padding: 20px;
@@ -331,10 +353,15 @@ header #call:hover{
     border-radius: 5px;
   }
    form .name{
-    width: 40%;
+    width: 80%;
+    margin:10px auto;
+    padding: 20px;
+    border-radius: 5px;
    }
    .phone input, .email input, textarea{
     width: 80%;
+    margin:10px auto;
+    padding: 20px;
    }
    form input , textarea{
     margin-bottom: 40px;
@@ -355,6 +382,11 @@ header #call:hover{
    form #btn-send:hover{
     background-color: #198754;
    }
+   #formMessage{
+    display:none;
+     margin-top:20px;
+    font-weight:bold;
+   }
    @keyframes shake {
   0%, 100% { transform: translateX(0); }
   20%, 60% { transform: translateX(-8px); }
@@ -362,6 +394,20 @@ header #call:hover{
 }
 .shake {
   animation: shake 0.4s ease;
+}
+#toast{
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #4CAF50;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  font-size: 16px;
+  display: none;
+  z-index: 9999;
+  transition: all 0.5s ease;
 }
   
    @media (max-width: 768px) {

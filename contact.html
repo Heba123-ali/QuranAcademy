@@ -45,28 +45,40 @@
       
         <a href="https://wa.me/201152503447" target="_blank" class="whatsapp-btn"><i class="fa-brands fa-whatsapp"></i></a>
       
-        <section id="contact-section" >
-  <div class="container text-center" style="padding-top: 6rem;">
-    <form id="contactForm" action="" class="w-75 m-auto">
-      <h2 class="my-5">تواصل معنا</h2>
-      <div class="name w-100">
-        <input type="text" class="name ms-2" required placeholder=" الاسم الاول" name="first_name">
-        <input type="text" class="name" required placeholder=" الاسم الاخير" name="last_name">
-      </div>
-      <div class="phone">
-        <input type="number" required placeholder="رقم الواتساب" name="phone">
-      </div>
-      <div class="email">
-        <input type="email" required placeholder="البريد الالكتروني" name="email">
-      </div>
-      <div class="form-floating">
-        <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea2" style="height: 100px" name="message" required></textarea>
-        <label for="floatingTextarea2">الرساله</label>
-      </div>
-      <input type="submit" role="button" id="btn-send" value="ارسال">
-    </form>
+         <section id="contact-section" class="mb-5">
+  <div class="container text-center">
+<form id="contactForm" 
+      action="https://formspree.io/f/mzzkgvpd" 
+      method="POST"
+      class="w-75 m-auto">
+    
+  <h2 class="my-5">تواصل معنا</h2>
 
-    <div id="formMessage" style="display:none; margin-top:20px; font-weight:bold;"></div>
+  <div class="w-100" style="display: flex; gap: 10px; flex-wrap: wrap;">
+    <input type="text" class="name" required placeholder="الاسم الأول" name="first_name">
+    <input type="text" class="name" required placeholder="الاسم الأخير" name="last_name">
+  </div>
+
+  <div class="phone">
+    <input type="number" required placeholder="رقم الواتساب" name="phone" style="width: 80%;">
+  </div>
+
+  <div class="email">
+    <input type="email" required placeholder="البريد الإلكتروني" name="email" style="width: 80%;">
+  </div>
+
+  <div class="form-floating">
+    <textarea class="form-control" placeholder="اكتب رسالتك هنا..." id="floatingTextarea2" style="height: 100px; width: 80%;" name="message" required></textarea>
+  </div>
+
+  <input type="submit" role="button" id="btn-send" value="إرسال"
+    style="padding: 10px 20px; border-radius: 5px; color: #fff; background-color: #9c773f; width: 40%; font-weight: 600; font-size: 1.2rem; cursor: pointer; margin-top: 15px;">
+
+  <div id="formMessage" style="display:none; margin-top:20px; font-weight:bold;"></div>
+
+</form>
+
+   
   </div>
         </section>
     </main>
